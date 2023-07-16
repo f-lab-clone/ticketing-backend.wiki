@@ -8,7 +8,7 @@ feat/1-init-project
 feat/2-implement-performance
 ```
 
-Main Branch에 `Squash Merge`만 허용합니다.
+Only Allow `Squash Merge` to Main Branch
 - reference [뱅크샐러드: 하루에 1000번 배포하는 조직 되기](https://blog.banksalad.com/tech/become-an-organization-that-deploys-1000-times-a-day/)
 - 해당 레퍼런스가 경험했던 많은 문제점을 해결한다고 느끼기에 선택했습니다.
 
