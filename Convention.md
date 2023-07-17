@@ -52,3 +52,19 @@ Issue: [CI: commit message convention #14](https://github.com/f-lab-clone/ticket
 Issue: [CI: 코드 컨벤션 체크 #6](https://github.com/f-lab-clone/ticketing-service/issues/6)
 
 [Git actions](https://github.com/f-lab-clone/ticketing-service/blob/main/.github/workflows/gradle-build-test-lint.yml#L24)와 [Local Git Hook](https://github.com/f-lab-clone/ticketing-service/blob/main/.github/hooks/pre-commit)을 통해 CI 진행
+
+```
+root = true
+
+[*]
+charset=utf-8
+end_of_line=lf
+indent_style=space
+indent_size=4
+insert_final_newline=true
+disabled_rules=no-wildcard-imports,import-ordering,comment-spacing
+
+[*.{kt,kts}]
+ktlint_code_style = ktlint_official
+```
+> [.editconfig](https://github.com/f-lab-clone/ticketing-service/blob/main/.editconfig)
