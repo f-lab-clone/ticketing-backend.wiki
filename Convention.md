@@ -68,3 +68,9 @@ disabled_rules=no-wildcard-imports,import-ordering,comment-spacing
 ktlint_code_style = ktlint_official
 ```
 > [.editconfig](https://github.com/f-lab-clone/ticketing-service/blob/main/.editconfig)
+
+# Application Level
+
+- Naming: camelCase
+- Time Format: ...
+- Serialization: ...
