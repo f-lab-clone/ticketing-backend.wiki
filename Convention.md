@@ -16,8 +16,8 @@ Only Allow `Squash Merge` to Main Branch
 ## Branch Strategy
 <img src="https://github.com/f-lab-clone/ticketing-service/assets/41976906/4694b400-e58b-4264-9fc9-a9b0c4cea3bf" width="1000" height="300">
 
-
-<br/>
+- master => main
+- feature => feat
 
 # Commit Message
 Issue: [CI: commit message convention #14](https://github.com/f-lab-clone/ticketing-service/issues/14)
