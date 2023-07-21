@@ -69,13 +69,14 @@ ktlint_code_style = ktlint_official
 ```
 > [.editconfig](https://github.com/f-lab-clone/ticketing-service/blob/main/.editconfig)
 
-# Application Level
+# Application Level Decision
 
 ## Naming Rule
 `camelCase` 를 기본적으로 사용하며 상수와 열거형(Enum)을 정의할 때는 대문자를 사용한다.
 
 ## Datetime Format Rule
 `java.time.LocalDatetime` 을 기본적으로 사용하며 문자열로 변환시 포맷은 ISO8601 형식을 따르고 마이크로세컨드 단위까지 표시한다.
+
 플랫폼이 글로벌 서비스이지 않기 때문에 UTC 등 타임존 설정은 하지 않고 모든 시간은 KST 타임존으로 간주 한다.
 
 ```Kotlin
@@ -85,3 +86,7 @@ localDateTimeString = FORMATTER.format(localDateTimeObj)
 // String to LocalDatetime
 localDateTimeObj = FORMATTER.parse(localDateTimeString)
 ```
+
+## (De)Serializer
+기본적으로 모든 통신은 json 형식으로 이루어지며 [Gson](https://github.com/google/gson)을 사용한다.
+> 코틀린에서 json (de)serializer은 kotlinx(jetbrains)와 gson(google)이 대표적으로 사용된다. Jetbrains사에서 만든 kotlinx를 채택하지 않은 이유는 1. `data class`로 정의한 dto 객체에 `@serializable` 이라는 어노테이션을 선언해야 하며 2. `kotlinx.LocalDateTime` 객체가 따로 존재하여 `java.time.LocalDateTime` 로 컨버팅시 필요없는 보일러 플레이트 코드가 발생하여 직관적인 Gson을 사용하기로 했습니다.
