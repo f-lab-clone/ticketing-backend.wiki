@@ -71,4 +71,17 @@ ktlint_code_style = ktlint_official
 
 # Application Level
 
-- Naming: camelCase
+## Naming Rule
+`camelCase` 를 기본적으로 사용하며 상수와 열거형(Enum)을 정의할 때는 대문자를 사용한다.
+
+## Datetime Format Rule
+`java.time.LocalDatetime` 을 기본적으로 사용하며 문자열로 변환시 포맷은 ISO8601 형식을 따르고 마이크로세컨드 단위까지 표시한다.
+플랫폼이 글로벌 서비스이지 않기 때문에 UTC 등 타임존 설정은 하지 않고 모든 시간은 KST 타임존으로 간주 한다.
+
+```Kotlin
+val FORMATTER = "yyyy-MM-dd'T'HH:mm:ss.SSSSSS".let { DateTimeFormatter.ofPattern(it) }
+// LocalDatetime to String
+localDateTimeString = FORMATTER.format(localDateTimeObj) 
+// String to LocalDatetime
+localDateTimeObj = FORMATTER.parse(localDateTimeString)
+```
