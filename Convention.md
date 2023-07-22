@@ -77,8 +77,9 @@ ktlint_code_style = ktlint_official
 ## Datetime Format Rule
 `java.time.LocalDatetime` 을 기본적으로 사용하며 문자열로 변환시 포맷은 ISO8601 형식을 따르고 마이크로세컨드 단위까지 표시한다.
 
-플랫폼이 글로벌 서비스이지 않기 때문에 UTC 등 타임존 설정은 하지 않고 모든 시간은 KST 타임존으로 간주 한다.
+`java.time.LocalDatetime.utcnow()` 메서드를 통해 UTC 표준시를 사용한다.
 
+문자열로 포맷으로 변환 및 `LocalDatetime` 객체로의 변환은 아래와 같이 사용할 수 있다.
 ```Kotlin
 val FORMATTER = "yyyy-MM-dd'T'HH:mm:ss.SSSSSS".let { DateTimeFormatter.ofPattern(it) }
 // LocalDatetime to String
@@ -90,6 +91,44 @@ localDateTimeObj = FORMATTER.parse(localDateTimeString)
 ## (De)Serializer
 기본적으로 모든 통신은 json 형식으로 이루어지며 [Gson](https://github.com/google/gson)을 사용한다.
 > 코틀린에서 json (de)serializer은 kotlinx(jetbrains)와 gson(google)이 대표적으로 사용된다. Jetbrains사에서 만든 kotlinx를 채택하지 않은 이유는 1. `data class`로 정의한 dto 객체에 `@serializable` 이라는 어노테이션을 선언해야 하며 2. `kotlinx.LocalDateTime` 객체가 따로 존재하여 `java.time.LocalDateTime` 로 컨버팅시 필요없는 보일러 플레이트 코드가 발생하여 직관적인 Gson을 사용하기로 했습니다.
+
+`java.time.LocalDatetime` 객체를 직렬화(역직렬화) 할때 ISO8601 포맷으로 변환(파싱) 해야 한다. 아래 로직은 Gson의 `JsonSerializer<T>, JsonDeserializer<T>`를 상속받아 처리한다.
+
+```kotlin
+class DateTimeConverter : JsonSerializer<LocalDateTime>, JsonDeserializer<LocalDateTime> {
+    private val FORMATTER = "yyyy-MM-dd'T'HH:mm:ss.SSSSSSS"
+        .let { DateTimeFormatter.ofPattern(it) }
+
+    override fun serialize(src: LocalDateTime?, typeOfSrc: Type?, context: JsonSerializationContext?): JsonElement {
+        return JsonPrimitive(FORMATTER.format(src))
+    }
+
+    override fun deserialize(json: JsonElement?, typeOfT: Type?, context: JsonDeserializationContext?): LocalDateTime? {
+        return FORMATTER.parse(json!!.asJsonPrimitive.asString) as LocalDateTime?
+    }
+}
+```
+
+```kotlin
+private val samplePerformanceCreateRequest: PerformanceCreateRequest = PerformanceCreateRequest(
+    title = "test title",
+    date = LocalDateTime.now(),
+    bookingEndTime = LocalDateTime.now() + Duration.ofHours(2),
+    bookingStartTime = LocalDateTime.now() + Duration.ofHours(1),
+    maxAttendees = 10
+)
+
+private val gson: Gson = GsonBuilder().registerTypeAdapter(LocalDateTime::class.java, DateTimeConverter()).create()
+
+// Serialize
+jsonObj = gson.toJson(samplePerformanceCreateRequest)
+
+// Deserialize
+Obj = gson.fromJson(jsonObj)
+```
+
+- [Gson 라이브러리 사용법 및 예제](https://hianna.tistory.com/629)
+- [Gson github](https://github.com/google/gson)
 
 ## Test 
 
