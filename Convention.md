@@ -93,18 +93,18 @@ localDateTimeObj = FORMATTER.parse(localDateTimeString)
 
 ## Test 
 
-**1. Controller Layer Test** 
+**1. Controller Layer Test** - 중간 크기 테스트
 - 컨트롤러 레이어는 웹과 맞붙어 있는 레이어로써, 외부 요인 차단이 불가능하다.
 - 따라서 슬라이스 테스트를 통해 테스팅한다.
-- 통합테스트와 유닛 테스트 경계에 위치(=중간 크기 테스트)해 있기 때문에 `src/test` 하위 폴더에 작성
+- 통합테스트와 유닛 테스트 경계에 위치해 있기 때문에 `src/test` 하위 폴더에 작성
 
-**2. Service Layer Test**
-- Repository 객체 Mock up 후 테스트한다 (=작은 크기 테스트)
+**2. Service Layer Test** - 작은 크기 테스트
+- Repository 객체 Mock up 후 테스트한다 
 - `src/test` 하위 폴더에 작성
 
-**3. Repository Layer Test**
+**3. Repository Layer Test** - 중간 크기 테스트
 - H2 DB가 아닌 [Testcontainer](https://github.com/f-lab-clone/ticketing-service/issues/31)를 이용 
-- DB 인스턴스와의 상호작용도 테스트하기 때문에 통합 테스트(=중간 크기 테스트), `src/integrationTest` 하위 폴더에 작성
+- DB 인스턴스와의 상호작용도 테스트하기 때문에 통합 테스트, `src/integrationTest` 하위 폴더에 작성
 
 
 **참고**
