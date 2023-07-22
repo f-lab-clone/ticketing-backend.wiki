@@ -90,3 +90,34 @@ localDateTimeObj = FORMATTER.parse(localDateTimeString)
 ## (De)Serializer
 기본적으로 모든 통신은 json 형식으로 이루어지며 [Gson](https://github.com/google/gson)을 사용한다.
 > 코틀린에서 json (de)serializer은 kotlinx(jetbrains)와 gson(google)이 대표적으로 사용된다. Jetbrains사에서 만든 kotlinx를 채택하지 않은 이유는 1. `data class`로 정의한 dto 객체에 `@serializable` 이라는 어노테이션을 선언해야 하며 2. `kotlinx.LocalDateTime` 객체가 따로 존재하여 `java.time.LocalDateTime` 로 컨버팅시 필요없는 보일러 플레이트 코드가 발생하여 직관적인 Gson을 사용하기로 했습니다.
+
+## Test 
+
+### 1. Controller Layer Test 
+- 컨트롤러 레이어는 웹과 맞붙어 있는 레이어로써, 외부 요인 차단이 불가능하다.
+- 따라서 슬라이스 테스트를 통해 테스팅한다.
+- 통합테스트와 유닛 테스트 경계에 위치해 있기 때문에 `src/test` 하위 폴더에 작성
+
+### 2. Service Layer Test
+- Repository 객체 Mock up 후 테스트한다
+- `src/test` 하위 폴더에 작성
+
+### 3. Repository Layer Test
+- H2 DB가 아닌 [Testcontainer](https://github.com/f-lab-clone/ticketing-service/issues/31)를 이용 
+- DB 인스턴스와의 상호작용도 테스트하기 때문에 통합테스트, `src/integrationTest` 하위 폴더에 작성
+
+
+### 참고
+
+- [레이어별 테스트](https://github.com/HomoEfficio/dev-tips/blob/master/Spring-Boot-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%B3%84-%ED%85%8C%EC%8A%A4%ED%8A%B8.md)
+
+> 구글은 단위테스트와 통합테스트 대신 작은/중간/큰 테스트라고 정의한다. 
+
+> 작은 테스트는 단 하나의 프로세스에서 실행되는 테스트를 의미한다. 또한 Sleep, I/O 연산, 네트워크에 접근해선 안된다. 
+
+> 중간 크기 테스트는 여러 프로세스와 스레드 이용이 가능하다 즉 데이터베이스 인스턴스의 실행이 가능하다. 
+
+> 테스트를 크기로 구분하는 것은 명확하지만, 범위로 구분하는 것은 모호한 면이 있다. 구글의 정의에 따르면 단위 테스트는 대체로 작은 테스트에 속한다.
+
+> \- 구글 엔지니어는 어떻게 일하는가?
+
