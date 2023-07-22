@@ -93,21 +93,21 @@ localDateTimeObj = FORMATTER.parse(localDateTimeString)
 
 ## Test 
 
-### 1. Controller Layer Test 
+**1. Controller Layer Test** 
 - 컨트롤러 레이어는 웹과 맞붙어 있는 레이어로써, 외부 요인 차단이 불가능하다.
 - 따라서 슬라이스 테스트를 통해 테스팅한다.
 - 통합테스트와 유닛 테스트 경계에 위치해 있기 때문에 `src/test` 하위 폴더에 작성
 
-### 2. Service Layer Test
+**2. Service Layer Test**
 - Repository 객체 Mock up 후 테스트한다
 - `src/test` 하위 폴더에 작성
 
-### 3. Repository Layer Test
+**3. Repository Layer Test**
 - H2 DB가 아닌 [Testcontainer](https://github.com/f-lab-clone/ticketing-service/issues/31)를 이용 
 - DB 인스턴스와의 상호작용도 테스트하기 때문에 통합테스트, `src/integrationTest` 하위 폴더에 작성
 
 
-### 참고
+**참고**
 
 - [레이어별 테스트](https://github.com/HomoEfficio/dev-tips/blob/master/Spring-Boot-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%B3%84-%ED%85%8C%EC%8A%A4%ED%8A%B8.md)
 
