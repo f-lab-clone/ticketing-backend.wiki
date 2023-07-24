@@ -22,7 +22,7 @@ Only Allow `Squash Merge` to Main Branch
 # Commit Message
 Issue: [CI: commit message convention #14](https://github.com/f-lab-clone/ticketing-service/issues/14)
 
-Setup Guide: [pre-commit, husky 없이 Git Hooks 사용하기](https://devkly.com/devops/git-hooks/)
+[Setup Guide](https://devkly.com/devops/git-hooks/)
 
 [Git actions](https://github.com/f-lab-clone/ticketing-service/blob/main/.github/workflows/commit-msg-check.yml)와 [Local Git Hook](https://github.com/f-lab-clone/ticketing-service/blob/main/.github/hooks/prepare-commit-msg)을 통해 CI 진행
 
@@ -53,7 +53,7 @@ Setup Guide: [pre-commit, husky 없이 Git Hooks 사용하기](https://devkly.co
 # Code: ktlint
 Issue: [CI: 코드 컨벤션 체크 #6](https://github.com/f-lab-clone/ticketing-service/issues/6)
 
-Setup Guide: [pre-commit, husky 없이 Git Hooks 사용하기](https://devkly.com/devops/git-hooks/)
+[Setup Guide](https://devkly.com/devops/git-hooks/)
 
 [Git actions](https://github.com/f-lab-clone/ticketing-service/blob/main/.github/workflows/gradle-build-test-lint.yml#L24)와 [Local Git Hook](https://github.com/f-lab-clone/ticketing-service/blob/main/.github/hooks/pre-commit)을 통해 CI 진행
 
