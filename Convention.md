@@ -154,6 +154,9 @@ Obj = gson.fromJson(jsonObj)
 - DB 인스턴스와의 상호작용도 테스트하기 때문에 통합 테스트
 - `src/integrationTest` 하위 폴더에 작성
 
+<br/>
+
+**자세한 내용**은 [웹 레이어 테스트는 단위테스트일까 통합테스트일까](https://devkly.com/web/web-layer-test/) 에 기술했다.
 
 참고
 - [레이어별 테스트](https://github.com/HomoEfficio/dev-tips/blob/master/Spring-Boot-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%B3%84-%ED%85%8C%EC%8A%A4%ED%8A%B8.md)
