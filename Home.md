@@ -1,5 +1,7 @@
 Welcome to the ticketing-service wiki!
 
+## 팀원 소개 
+
 |이름|역할|
 |------|---|
 |[안준하](https://github.com/junha-ahn)|리더,인프라|
