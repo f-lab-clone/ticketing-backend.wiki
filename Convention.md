@@ -53,8 +53,6 @@ Issue: [CI: commit message convention #14](https://github.com/f-lab-clone/ticket
 # Code: ktlint
 Issue: [CI: 코드 컨벤션 체크 #6](https://github.com/f-lab-clone/ticketing-service/issues/6)
 
-[Setup Guide](https://devkly.com/devops/git-hooks/)
-
 [Git actions](https://github.com/f-lab-clone/ticketing-service/blob/main/.github/workflows/gradle-build-test-lint.yml#L24)와 [Local Git Hook](https://github.com/f-lab-clone/ticketing-service/blob/main/.github/hooks/pre-commit)을 통해 CI 진행
 
 ```
@@ -160,7 +158,6 @@ Obj = gson.fromJson(jsonObj)
 
 <br/>
 
-**자세한 내용**은 [웹 레이어 테스트는 단위테스트일까 통합테스트일까](https://devkly.com/web/web-layer-test/) 에 기술했다.
-
 참고
+- [웹 레이어 테스트는 단위테스트일까 통합테스트일까](https://devkly.com/web/web-layer-test/)
 - [레이어별 테스트](https://github.com/HomoEfficio/dev-tips/blob/master/Spring-Boot-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%B3%84-%ED%85%8C%EC%8A%A4%ED%8A%B8.md)
