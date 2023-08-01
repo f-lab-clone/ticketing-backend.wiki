@@ -16,11 +16,6 @@ This project is ...
 - [김민준](https://github.com/minjun3021): Backend
 - [강성진](https://github.com/enKODING1): Frontend
 
-## Repository 
-- [Backend](https://github.com/f-lab-clone/ticketing-backend)
-- [Frondend](https://github.com/f-lab-clone/ticketing-frontend)
-- [Infra](https://github.com/f-lab-clone/ticketing-infra)
-
 ## Backend 
 
 You can check more information [here](https://github.com/f-lab-clone/ticketing-backend/wiki/1.-Introduction)
