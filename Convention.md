@@ -160,4 +160,3 @@ Obj = gson.fromJson(jsonObj)
 
 참고
 - [웹 레이어 테스트는 단위테스트일까 통합테스트일까](https://devkly.com/web/web-layer-test/)
-- [레이어별 테스트](https://github.com/HomoEfficio/dev-tips/blob/master/Spring-Boot-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%B3%84-%ED%85%8C%EC%8A%A4%ED%8A%B8.md)
