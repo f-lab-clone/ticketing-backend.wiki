@@ -100,7 +100,7 @@ HTTP_STATUS: 400, 401, 403, 404, 500 ...
     success: false, // FIXED, NOT_NULL
     message: "error message", // FIXED, NOT_NULL
     error_code: 123 // FIXED, NOT_NULL
-    errors: [] || null, // (validation- error) 
+    errors: [] || null, // (validation-errors) 
 }
 ```
 
