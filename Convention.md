@@ -76,6 +76,29 @@ ktlint_code_style = ktlint_official
 ## Naming Rule
 `camelCase` 를 기본적으로 사용하며 상수와 열거형(Enum)을 정의할 때는 대문자를 사용한다.
 
+
+## HTTP Response
+Issue: [레이어간 데이터 전달 형식 정의 ](https://github.com/f-lab-clone/ticketing-backend/issues/36)
+
+SUCCESS
+```javascript
+{
+    success: true, // FIXED, NOT_NULL
+    message: "success", // FIXED, NOT_NULL
+    data: [] || null || data
+}
+```
+
+ERROR
+```javascript
+{
+    success: false, // FIXED, NOT_NULL
+    message: "error message", // FIXED, NOT_NULL
+    error_code: 123 // FIXED, NOT_NULL
+    errors: [] || null, // (validation- error) 
+}
+```
+
 ## Datetime Format Rule
 `java.time.LocalDatetime` 을 기본적으로 사용하며 문자열로 변환시 포맷은 ISO8601 형식을 따르고 마이크로세컨드 단위까지 표시한다.
 
