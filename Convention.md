@@ -82,6 +82,8 @@ Issue: [레이어간 데이터 전달 형식 정의 ](https://github.com/f-lab-c
 
 SUCCESS
 ```javascript
+HTTP_STATUS: 200, 201 ... 
+
 {
     success: true, // FIXED, NOT_NULL
     message: "success", // FIXED, NOT_NULL
@@ -91,6 +93,9 @@ SUCCESS
 
 ERROR
 ```javascript
+HTTP_STATUS: 400, 401 ... 
+// 500 상황에서도 해당 format은 준수되어야 한다.
+
 {
     success: false, // FIXED, NOT_NULL
     message: "error message", // FIXED, NOT_NULL
