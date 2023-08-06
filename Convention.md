@@ -104,8 +104,26 @@ HTTP_STATUS: 400, 401, 403, 404, 500 ...
 }
 ```
 ## Serialization
-기본적으로 모든 통신은 json 형식으로 이루어지며 [Gson](https://github.com/google/gson)을 사용한다.
+기본적으로 모든 통신은 `application/json` 형식으로 이루어지며 [Gson](https://github.com/google/gson)을 사용한다.
+
 > 코틀린에서 json (de)serializer은 kotlinx(jetbrains)와 gson(google)이 대표적으로 사용된다. Jetbrains사에서 만든 kotlinx를 채택하지 않은 이유는 `data class`로 정의한 dto 객체에 `@serializable` 이라는 어노테이션을 선언해야 하며, `kotlinx.LocalDateTime` 객체가 따로 존재하여 `java.time.OffesetDateTime` 로 컨버팅시 필요없는 보일러 플레이트 코드가 발생하여 직관적인 `Gson`을 사용하기로 했다.
+
+
+### OffsetDatetime Conversion
+HTTP 통신 중 JSON 포맷은 Gson을 통해 Serialization/Deserialization 된다. 이때 외부에서 들어오는 ISO8601 Datetime String 중 Timezone offset이 UTC(+00:00)이 아닌 경우 UTC 시간으로 자동 변경된다.
+```text
+{
+  “datetime”: “2000-01-01T09:00:00.001+09:00”
+} 
+```
+위의 DatetimeString은 아래와 같은 UTC 시간으로 변경되어 Serialization 된다.
+```kotlin
+DatetimeObj = OffsetDatetime.of(2000,1,1,0,0,0,1,”00:00”)
+```
+> 세부 내용은 `config/WebConfig.kt`, `config/GsonConfig.kt` 를 확인한다.
+> 2000-01-01T00:00:00.001Z는 2000-01-01T00:00:00.001+00:00 과 같은 의미이며 Z는 UTC timezone을 의미한다.
+**만약 Timezone Offset 정보(+00:00)가 Datetime String에 존재하지 않는다면 파싱시 `IllegalArgumentationException` 을 발생하게 된다.
+
 
 `java.time.OffesetDateTime` 객체를 직렬화(역직렬화) 할때 ISO8601 포맷으로 변환(파싱) 해야 한다. 아래 로직은 Gson의 `JsonSerializer<T>, JsonDeserializer<T>`를 상속받아 처리한다.
 
@@ -124,23 +142,30 @@ class DateTimeConverter : JsonSerializer< OffesetDateTime?>, JsonDeserializer< O
 }
 ```
 
+
 ```kotlin
-private val samplePerformanceCreateRequest: PerformanceCreateRequest = PerformanceCreateRequest(
-    title = "test title",
-    date = OffesetDateTime.now(),
-    bookingEndTime = OffesetDateTime.now() + Duration.ofHours(2),
-    bookingStartTime = OffesetDateTime.now() + Duration.ofHours(1),
-    maxAttendees = 10
-)
+@Test
+fun `All API only returns OffsetDateTime in UTC without any offset info`() {
+        val performanceCreateRequest = "{\"title\":\"test title\"," +
+            "\"date\":\"2022-09-01T21:00:00.001+09:00\"," +
+            "\"bookingStartTime\":\"2022-09-01T22:00:00.001+09:00\"," +
+            "\"bookingEndTime\":\"2022-09-01T23:00:00.001+09:00\"," +
+            "\"maxAttendees\":10}"
 
-private val gson: Gson = GsonBuilder().registerTypeAdapter(OffesetDateTime::class.java, DateTimeConverter()).create()
-
-// Serialize
-jsonObj = gson.toJson(samplePerformanceCreateRequest)
-
-// Deserialize
-Obj = gson.fromJson(jsonObj)
+        mockMvc.perform(
+            post("/performances")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(performanceCreateRequest)
+        )
+            .andExpect(status().isOk)
+            .andExpect(content().contentType(MediaType.APPLICATION_JSON))
+            .andExpect(jsonPath("$.date").value("2022-09-01T12:00:00.001Z"))
+            .andExpect(jsonPath("$.bookingStartTime").value("2022-09-01T13:00:00.001Z"))
+            .andExpect(jsonPath("$.bookingEndTime").value("2022-09-01T14:00:00.001Z"))
+} 
 ```
+> [Feat/39 Time 컨벤션 정의](https://github.com/f-lab-clone/ticketing-backend/pull/55/files#diff-c2026b713cd48f56987ef45a84be3d1bd2e36cc87f684c3c98ae9a002aaea822)
+
 
 ### Datetime Format Rule
 `java.time.OffesetDateTime` 을 기본적으로 사용하며 문자열로 변환시 포맷은 ISO8601 형식을 따르고 마이크로세컨드 단위까지 표시한다.
@@ -155,21 +180,6 @@ DateTimeString = FORMATTER.format(DateTimeObj)
 // String to OffesetDateTime
 DateTimeObj = FORMATTER.parse(DateTimeString)
 ```
-
-### OffsetDatetime Conversion
-HTTP 통신 중 JSON 포맷은 Gson을 통해 Serialization/Deserialization 된다. 이때 외부에서 들어오는 ISO8601 Datetime String 중 Timezone offset이 UTC(+00:00)이 아닌 경우 UTC 시간으로 자동 변경된다.
-```text
-{
-  “datetime”: “2000-01-01T09:00:00.001+09:00”
-} 
-```
-위의 DatetimeString은 아래와 같은 UTC 시간으로 변경되어 Serialization 된다.
-```kotlin
-DatetimeObj = OffsetDatetime.of(2000,1,1,0,0,0,1,”00:00”)
-```
-> 세부 내용은 `config/WebConfig.kt`, `config/GsonConfig.kt` 를 확인한다.
-> 2000-01-01T00:00:00.001Z는 2000-01-01T00:00:00.001+00:00 과 같은 의미이며 Z는 UTC timezone을 의미한다.
-**만약 Timezone Offset 정보(+00:00)가 Datetime String에 존재하지 않는다면 파싱시 `IllegalArgumentationException` 을 발생하게 된다.
 
 ## Test 
 
