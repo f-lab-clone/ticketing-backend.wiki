@@ -85,9 +85,10 @@ SUCCESS
 HTTP_STATUS: 200, 201 ... 
 
 {
-    success: true, // FIXED, NOT_NULL
-    message: "success", // FIXED, NOT_NULL
-    data: [] || null || data
+    path: String,
+    timestamp: Integer,
+    message: String,
+    data: [] || null || data,
 }
 ```
 
@@ -97,10 +98,10 @@ HTTP_STATUS: 400, 401, 403, 404, 500 ...
 // 500 상황에서도 해당 format은 준수되어야 한다.
 
 {
-    success: false, // FIXED, NOT_NULL
-    message: "error message", // FIXED, NOT_NULL
-    error_code: 123 // FIXED, NOT_NULL
-    errors: [] || null, // (validation-errors) 
+    path: String,
+    timestamp: Integer,
+    message: String,
+    errorCode: Integer,
 }
 ```
 ## Serialization
