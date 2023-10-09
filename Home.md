@@ -7,7 +7,7 @@ This project is ...
 <br/>
 
 **Member**
-- [안준하](https://github.com/junha-ahn): Team leader
+- [안준하](https://github.com/junha-ahn): Infra / Project Leader
 - [임하영](https://github.com/hihahayoung): Infra
 - [박정섭](https://github.com/ParkJeongseop): Backend
 - [김민준](https://github.com/minjun3021): Backend
