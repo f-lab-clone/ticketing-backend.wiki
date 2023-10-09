@@ -11,7 +11,6 @@ This project is ...
 - [임하영](https://github.com/hihahayoung): Infra
 - [박정섭](https://github.com/ParkJeongseop): Backend
 - [김민준](https://github.com/minjun3021): Backend
-- [강성진](https://github.com/enKODING1): Frontend
 
 ## Backend 
 
