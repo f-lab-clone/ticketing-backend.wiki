@@ -27,9 +27,3 @@ Backend Short Instruction
 You can check more information [here](https://github.com/f-lab-clone/ticketing-infra/wiki/1.-Introduction)
 
 Infra Short Instruction
-
-## Frontend 
-
-You can check more information [here](https://github.com/f-lab-clone/ticketing-frontend/wiki/1.-Introduction)
-
-Frontend Short Instruction
