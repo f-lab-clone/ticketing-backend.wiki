@@ -80,30 +80,79 @@ ktlint_code_style = ktlint_official
 ## HTTP Response
 Issue: [레이어간 데이터 전달 형식 정의 ](https://github.com/f-lab-clone/ticketing-backend/issues/36)
 
-SUCCESS
+
+### **SUCCESS**
 ```javascript
 HTTP_STATUS: 200, 201 ... 
 
 {
-    path: String,
-    timestamp: Integer,
-    message: String,
-    data: [] || null || data,
+    "timestamp": "2023-10-13T14:21:54.3281858Z",
+    "message": "success",
+    "data": {
+         controller가 반환한 값이 들어가있다.
+    },
+    "path": "/events/1",
+    "totalElements": null
 }
 ```
 
-ERROR
+### **ERROR**
 ```javascript
 HTTP_STATUS: 400, 401, 403, 404, 500 ...
 // 500 상황에서도 해당 format은 준수되어야 한다.
 
 {
-    path: String,
-    timestamp: Integer,
-    message: String,
-    errorCode: Integer,
+    "timestamp": "2023-10-13T14:43:22.1755822Z",
+    "errorCode": 40000,
+    "message": "해당 레코드를 찾을수 없습니다.",
+    "path": "/reservations"
+}
+
+```    
+ 
+애플리케이션 동작시 발생하는 에러에 대해 서버에서 의도된 response값을 반환하기 위하여 예상되는 오류들은 Eum class인 ErrorCodes에  정의되어있음.   
+```java
+enum class ErrorCodes(val status: HttpStatus, val message: String, val errorCode: Int) {
+    // 400  Bad Request
+    VALIDATION_FAILED(HttpStatus.BAD_REQUEST, "유효성 검증에 실패하였습니다.", 10001),
+    MESSAGE_NOT_READABLE(HttpStatus.BAD_REQUEST, "올바른 형식의 요청이 아닙니다", 10002),
+    // 404  Not Found
+    ENTITY_NOT_FOUND(HttpStatus.NOT_FOUND, "해당 레코드를 찾을수 없습니다.", 40000),
+    ...
+}
+```   
+
+ErrorCodes를 필드로 갖는 CustomException을 정의하여 비지니스 로직에서 문제가 생겼을때 Serivce Layer에서 errorCode와 함께 CustomException을 호출한다.  
+```java
+userRepository.findByEmail(username) ?: let { throw CustomException(ErrorCodes.ENTITY_NOT_FOUND) }
+```
+
+
+위에서 발생한 CustomException은  RestControllerAdbice가 Handle하여 의도한 response를 반환한다.
+Controller에서 매 메소드마다 try-catch로  발생한 Exception을 처리 하는거 보다 훨씬 깔끔하다.
+
+```java
+
+@RestControllerAdvice
+class GlobalExceptionHandler {
+
+    @ExceptionHandler(value = [CustomException::class])
+    fun handleCustomException(exception: CustomException, request: HttpServletRequest): ResponseEntity<ErrorResponseDTO> {
+        val errorCode = exception.errorCode
+        val errorDto = ErrorResponseDTO(
+            errorCode = exception.errorCode.errorCode,
+            message = exception.errorCode.message,
+            path = request.requestURI
+        )
+        return ResponseEntity(errorDto, errorCode.status)
+    }
+...
 }
 ```
+
+
+
+
 ## Serialization
 기본적으로 모든 통신은 `application/json` 형식으로 이루어지며 [Gson](https://github.com/google/gson)을 사용한다.
 
