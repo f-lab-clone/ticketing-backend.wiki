@@ -96,7 +96,7 @@ HTTP_STATUS: 200, 201 ...
 }
 ```
 
-### **SUCCESS처리 방식 **
+### SUCCESS처리 방식 
 
 ### **ERROR RESPONSE**
 ```javascript
@@ -111,7 +111,7 @@ HTTP_STATUS: 400, 401, 403, 404, 500 ...
 }
 
 ```    
-### **ERROR 처리 방식 **
+### ERROR 처리 방식 
 애플리케이션 동작시 발생하는 에러에 대해 서버에서 의도된 response값을 반환하기 위하여 예상되는 오류들은 Eum class인 ErrorCodes에  정의되어있음.   
 ```java
 enum class ErrorCodes(val status: HttpStatus, val message: String, val errorCode: Int) {
@@ -130,7 +130,7 @@ userRepository.findByEmail(username) ?: let { throw CustomException(ErrorCodes.E
 ```
 
 
-위에서 발생한 CustomException은  RestControllerAdbice가 Handle하여 의도한 response를 반환한다.
+위에서 발생한 CustomException은  RestControllerAdbice가 Handle하여 의도한 response를 반환한다.    
 Controller에서 매 메소드마다 try-catch로  발생한 Exception을 처리 하는거 보다 훨씬 깔끔하다.
 
 ```java
