@@ -81,7 +81,7 @@ ktlint_code_style = ktlint_official
 Issue: [레이어간 데이터 전달 형식 정의 ](https://github.com/f-lab-clone/ticketing-backend/issues/36)
 
 
-### **SUCCESS**
+### **SUCCESS RESPONSE**
 ```javascript
 HTTP_STATUS: 200, 201 ... 
 
@@ -96,7 +96,9 @@ HTTP_STATUS: 200, 201 ...
 }
 ```
 
-### **ERROR**
+### **SUCCESS처리 방식 **
+
+### **ERROR RESPONSE**
 ```javascript
 HTTP_STATUS: 400, 401, 403, 404, 500 ...
 // 500 상황에서도 해당 format은 준수되어야 한다.
@@ -109,7 +111,7 @@ HTTP_STATUS: 400, 401, 403, 404, 500 ...
 }
 
 ```    
- 
+### **ERROR 처리 방식 **
 애플리케이션 동작시 발생하는 에러에 대해 서버에서 의도된 response값을 반환하기 위하여 예상되는 오류들은 Eum class인 ErrorCodes에  정의되어있음.   
 ```java
 enum class ErrorCodes(val status: HttpStatus, val message: String, val errorCode: Int) {
