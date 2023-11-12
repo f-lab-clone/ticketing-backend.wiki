@@ -6,7 +6,7 @@
 
 # 1. Instruction
 
-<img src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/b728aab9-d2ce-41bd-a448-c5c181b61453"  width="50%" height="50%"/>
+<img src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/b728aab9-d2ce-41bd-a448-c5c181b61453"  width="70%" height="70%"/>
 
 목표: 성능 테스트를 위한 티켓팅 서비스 구현
 - 웹 Best Practice 고민 및 적용
