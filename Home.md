@@ -17,9 +17,10 @@
 | 임하영     |  Infra     | [hihahayoung](https://github.com/hihahayoung) |
 |  박정섭    |  Backend     | [ParkJeongseop](https://github.com/ParkJeongseop) |
 |  김민준    |   Backend   | [minjun3021](https://github.com/minjun3021) |
-> 하차자 제외
-
+> 하차자 제외 ([회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) 참고)
 [프로젝트 시작 일기](https://devkly.com/essay/f-lab-clone-start/)를 보면 알 수 있듯, 모두 **현역 군인**으로써 프로젝트를 진행했나갔습니다.
+
+
 
 
 # 3. Issue List
