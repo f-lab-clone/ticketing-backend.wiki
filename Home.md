@@ -30,7 +30,7 @@
 
 - [`SignIn` Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/105)
   - 100만건 데이터 단일 컬럼에 대한 인덱스 추가 후 Slow Query 개선
-  - 암호화 CPU 성능 이슈: CPU 코어수 증가 및 암호화 난이도 조절에 따른 변화 관찰
+  - 암호화 CPU 성능 이슈: CPU 코어수 증가 및 [암호화 난이도 조절](https://github.com/f-lab-clone/ticketing-backend/issues/107)에 따른 변화 관찰
 
 - [JVM Warm Up Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/108)
   - 프로세스 생성 후 동일 테스트를 반복함으로 JVM CodeHeap 및 성능 변화 관찰
@@ -52,10 +52,6 @@
 - [Terraform으로 EKS Pod에 Secret 주입](https://devkly.com/devops/terraform-secret-manager/)
 - [[발표자료] Desired State를 중심으로 알아보는 인프라 환경](https://github.com/f-lab-clone/ticketing-backend/wiki/Desired-State%EB%A5%BC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B4%EB%8A%94-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%99%98%EA%B2%BD)
 
-## 백엔드
-
-- Time 컨벤션, 레이어간 데이터(에러, 응답 등) 전달 형식 등의 Best Practice에 대한 고민을 담은 [API 고도화](https://github.com/f-lab-clone/ticketing-backend/issues/52)
-
 ## 성능 테스트 환경 구축
 - [Terraform을 통해 전체 배포 환경 구현](https://github.com/f-lab-clone/ticketing-infra/issues/1)
 - [ALB LCU를 이용한 SpikeTest 요금 계산](https://github.com/f-lab-clone/ticketing-infra/issues/62)
@@ -69,6 +65,12 @@
 - [jacoco + codecov를 이용한 테스트 커버리지 80% 이상 유지](https://github.com/f-lab-clone/ticketing-backend/issues/5)
 - [프로젝트 패키지 구조 고민](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
 - [testcontainer를 통해 MySQL Container 도입 통합테스트 환경 구축](https://github.com/f-lab-clone/ticketing-backend/issues/31)
+
+
+## 백엔드
+
+- Time 컨벤션, 레이어간 데이터(에러, 응답 등) 전달 형식, 로깅 등의 Best Practice에 대한 고민을 담은 [API 고도화](https://github.com/f-lab-clone/ticketing-backend/issues/52)
+
 
 # 4. Architecture
 
