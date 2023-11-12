@@ -38,7 +38,7 @@
 
 # 3. Issue List
 
-## 성능테스트 보고서 
+성능테스트 보고서 
 
 - [`SignIn` Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/105)
   - 100만건 데이터 단일 컬럼에 대한 인덱스 추가 후 Slow Query 개선
@@ -58,13 +58,13 @@
 
 
 
-## 인프라
+인프라
 - 비용 절감을 위해 [AWS ALB 삭제 후 Nginx Ingress(Baremetal) 구축](https://github.com/f-lab-clone/ticketing-infra/issues/42)
 - [How to scrape metrics from multiple pods using spring-actuator](https://medium.com/@hayounglim/prometheus-helm-how-to-scrape-metrics-from-multiple-pods-using-spring-actuator-08fccd0cf69e)
 - [Terraform으로 EKS Pod에 Secret 주입](https://devkly.com/devops/terraform-secret-manager/)
 - [[발표자료] Desired State를 중심으로 알아보는 인프라 환경](https://github.com/f-lab-clone/ticketing-backend/wiki/Desired-State%EB%A5%BC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B4%EB%8A%94-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%99%98%EA%B2%BD)
 
-## 성능 테스트 환경 구축
+성능 테스트 환경 구축
 - [Terraform을 통해 전체 배포 환경 구현](https://github.com/f-lab-clone/ticketing-infra/issues/1)
 - [ALB LCU를 이용한 SpikeTest 요금 계산](https://github.com/f-lab-clone/ticketing-infra/issues/62)
 - [성능테스트 환경 구축을 위한 고민](https://github.com/f-lab-clone/ticketing-infra/issues/32)
@@ -72,16 +72,13 @@
 - [테스트용 생성 및 대용량 데이터 DB Insert](https://github.com/f-lab-clone/ticketing-backend/issues/101) 
 - [Prometheus, Grafana를 이용한 모니터링 환경 구축](https://github.com/f-lab-clone/ticketing-infra/issues/30)
 
-## CI
-- [Convention Docs](https://github.com/f-lab-clone/ticketing-backend/wiki/Convention) (Branch, CommitMsg, Naming, HTTP Response, Serialization, Test 등)
-- [jacoco + codecov를 이용한 테스트 커버리지 80% 이상 유지](https://github.com/f-lab-clone/ticketing-backend/issues/5)
+백엔드
 - [프로젝트 패키지 구조 고민](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
+- [Convention Docs](https://github.com/f-lab-clone/ticketing-backend/wiki/Convention) (Branch, CommitMsg, Naming, HTTP Response, Serialization, Test 등 정의)
+- Time 컨벤션, 레이어간 데이터(에러, 응답 등) 전달 형식, 로깅 등의 Best Practice 고민/구현을 담은 [API 고도화](https://github.com/f-lab-clone/ticketing-backend/issues/52)
+- [jacoco + codecov를 이용한 테스트 커버리지 80% 이상 유지](https://github.com/f-lab-clone/ticketing-backend/issues/5)
 - [testcontainer를 통해 MySQL Container 도입 통합테스트 환경 구축](https://github.com/f-lab-clone/ticketing-backend/issues/31)
 
-
-## 백엔드
-
-- Time 컨벤션, 레이어간 데이터(에러, 응답 등) 전달 형식, 로깅 등의 Best Practice에 대한 고민을 담은 [API 고도화](https://github.com/f-lab-clone/ticketing-backend/issues/52)
 
 
 # 4. Architecture
