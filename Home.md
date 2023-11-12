@@ -51,7 +51,7 @@
 
 ## CD Pipeline
 
-![image](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/d8428a35-5262-4249-be35-1205a3686ea2)
+<img width="1085" alt="image" src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/02aa1f08-77b0-4366-b037-58c74392d47a">
 
 
 # 3. 성능 테스트 보고서
