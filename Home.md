@@ -3,13 +3,13 @@
 # 1. Instruction
 
 프로젝트 진행 기간 : 2023.07.01 ~ 2023.11.12 (약 5개월)
+- [회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) 참고
 
 [TODO: K6 => Grafana GIF 영상 첨부 위치]
 
 성능 테스트를 목적으로 티켓팅 서비스를 구현했습니다. 기본적인 웹 아키텍처에 담을 수 있는 고민부터 대기열 설계까지 프로젝트에 적용해보았습니다.
 
 # 2. 팀원 소개
-- [회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) 참고
 
 | 이름 | 역할 | Github |
 | ---- | ---- | ---- |
