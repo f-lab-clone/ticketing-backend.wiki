@@ -26,19 +26,19 @@
 
 ## 성능테스트 보고서 
 
-[`SignIn` Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/105)
-- 100만건 데이터 단일 컬럼에 대한 인덱스 추가 후 Slow Query 개선
-- 암호화 CPU 성능 이슈: CPU 코어수 증가 및 암호화 난이도 조절에 따른 변화 관찰
+- [`SignIn` Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/105)
+  - 100만건 데이터 단일 컬럼에 대한 인덱스 추가 후 Slow Query 개선
+  - 암호화 CPU 성능 이슈: CPU 코어수 증가 및 암호화 난이도 조절에 따른 변화 관찰
 
-[JVM Warm Up Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/108)
-- 프로세스 생성 후 동일 테스트를 반복함으로 JVM CodeHeap 및 성능 변화 관찰
+- [JVM Warm Up Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/108)
+  - 프로세스 생성 후 동일 테스트를 반복함으로 JVM CodeHeap 및 성능 변화 관찰
 
-[인터파크 트래픽 0.001% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/135)
-- 천만건 데이터 `SELECT COUNT(*)`를 `NoOffset`을 사용한 구조로 개선
-- 하나의 자원(=Event)에 대한 Lock 경쟁 발생에 대한 고민 및 [대기열 시스템](https://github.com/f-lab-clone/ticketing-backend/issues/72) 도입 후 테스트
+- [인터파크 트래픽 0.001% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/135)
+  - 천만건 데이터 `SELECT COUNT(*)`를 `NoOffset`을 사용한 구조로 개선
+  - 하나의 자원(=Event)에 대한 Lock 경쟁 발생에 대한 고민 및 [대기열 시스템](https://github.com/f-lab-clone/ticketing-backend/issues/72) 도입 후 테스트
 
-[인터파크 트래픽 0.01% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/136)
-- [TODO: 진행중 업데이트 필요]
+- [인터파크 트래픽 0.01% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/136)
+  - [TODO: 진행중 업데이트 필요]
 
 ## 인프라
 - 비용 절감을 위해 [AWS ALB 삭제 후 Nginx Ingress(Baremetal) 구축](https://github.com/f-lab-clone/ticketing-infra/issues/42)
