@@ -6,7 +6,8 @@
 
 [TODO: K6 => Grafana GIF 영상 첨부 위치]
 
-성능 테스트를 목적으로 티켓팅 서비스를 구현. 기본적인 웹 아키텍처에 담을 수 있는 `Best Practice`에 대한 고민부터 대기열 설계까지 프로젝트에 적용했습니다. `Terraform`과 `EKS`로 인프라 환경을 구축했으며 `Spring Boot`를 사용해 백엔드 환경을 구축. `Nodejs`와 `Redis`를 통해 대기열 시스템을 구축했습니다. `K6`를 통해 몇가지 `Spike Test`를 진행했으며 `Prometheus`, `Grafana`를 통해 모니터링 후 개선사항을 보고서에 담았습니다.
+성능 테스트를 목적으로 티켓팅 서비스를 구현했습니다. 
+- 기본적인 웹 아키텍처에 담을 수 있는 `Best Practice`에 대한 고민부터 대기열 설계까지 프로젝트에 적용했습니다. `Terraform`과 `EKS`로 인프라 환경을 구축했으며 `Spring Boot`를 사용해 백엔드 환경을 구축. `Nodejs`와 `Redis`를 통해 대기열 시스템을 구축했습니다. `K6`를 통해 몇가지 `Spike Test`를 진행했으며 `Prometheus`, `Grafana`를 통해 모니터링 후 개선사항을 보고서에 담았습니다.
 
 # 2. 팀원 소개
 
