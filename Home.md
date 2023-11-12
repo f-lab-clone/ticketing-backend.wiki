@@ -8,11 +8,8 @@
 
 <img src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/b728aab9-d2ce-41bd-a448-c5c181b61453"  width="70%" height="70%"/>
 
-목표: 성능 테스트를 위한 티켓팅 서비스 구현
+성능 테스트를 위한 티켓팅 서비스 구현
 - 웹 Best Practice 고민 및 적용
-- 인프라: Terraform, EKS, ArgoCD
-- 백엔드: Spring Boot
-- 대기열 시스템: Nodejs 및 Redis
 - K6를 활용한 Spike Test 수행
 - Prometheus 및 Grafana를 통한 모니터링 및 개선사항 보고서 작성
 
@@ -24,9 +21,9 @@
 
 | 이름 | Github | 기술 스택 |
 | ---- | ---- | ---- |
-| Backend    | https://github.com/f-lab-clone/ticketing-backend | kotlin, spring-boot, gradle, testcontainers, k6 | 
-| Infra     | https://github.com/f-lab-clone/ticketing-infra | aws,eks,terraform,helm,grafana,prometheus |
-| Queue System  | https://github.com/f-lab-clone/queuing-system | nodejs, redis|
+| Backend    | https://github.com/f-lab-clone/ticketing-backend | Kotlin, Spring-boot, Testcontainers, K6 | 
+| Infra     | https://github.com/f-lab-clone/ticketing-infra | AWS, EKS, Terraform, Helm, Argocd, Prometheus, Grafana |
+| Queue System  | https://github.com/f-lab-clone/queuing-system | Node.js, Redis|
 
 <br/>
 
