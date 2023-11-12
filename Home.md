@@ -1,5 +1,10 @@
 # 목차
 
+1. Instruction
+2. 팀원 소개
+3. Issue List
+4. Architecture
+
 # 1. Instruction
 
 프로젝트 진행 기간 : 2023.07.01 ~ 2023.11.12 ([회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D))
