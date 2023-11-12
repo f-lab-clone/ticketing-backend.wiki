@@ -1,25 +1,26 @@
 # 목차
 
 1. Instruction
-2. 팀원 소개
-3. Issue List
-4. Architecture
+2. 이슈 목록
+3. Architecture
 
 # 1. Instruction
 
-프로젝트 진행 기간 : 2023.07.01 ~ 2023.11.12 ([회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D))
+<img src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/b728aab9-d2ce-41bd-a448-c5c181b61453"  width="50%" height="50%"/>
 
-![k6_with_grafana_demo](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/ce9a6833-b588-4f42-9b67-10f2b480f3a0)
+목표: 성능 테스트를 위한 티켓팅 서비스 구현
+- 웹 Best Practice 고민 및 적용
+- 인프라: Terraform 및 EKS
+- 백엔드: Spring Boot
+- 대기열 시스템: Nodejs 및 Redis
+- K6를 활용한 Spike Test 수행
+- Prometheus 및 Grafana를 통한 모니터링 및 개선사항 보고서 작성
 
-> [TODO: 우리만의 이미지로 변경]
+<br/>
 
+진행 기간 : 2023.07.01 ~ 2023.11.12 ([회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D))
 
-성능 테스트를 목적으로 티켓팅 서비스를 구현했습니다. 
-- 기본적인 웹 아키텍처에 담을 수 있는 `Best Practice`에 대한 고민부터 대기열 설계까지 프로젝트에 적용했습니다. 
-- `Terraform`과 `EKS`로 인프라 환경을 구축했으며 `Spring Boot`를 사용해 백엔드 환경을 구축. `Nodejs`와 `Redis`를 통해 대기열 시스템을 구축했습니다. 
-- `K6`를 통해 몇가지 `Spike Test`를 진행했으며 `Prometheus`, `Grafana`를 통해 모니터링 후 개선사항을 보고서에 담았습니다.
-
-
+<br/>
 
 | 이름 | Github | 기술 스택 |
 | ---- | ---- | ---- |
@@ -27,7 +28,7 @@
 | Infra     | https://github.com/f-lab-clone/ticketing-infra | aws,eks,terraform,helm,grafana,prometheus |
 | Queue System  | https://github.com/f-lab-clone/queuing-system | nodejs, redis|
 
-# 2. 팀원 소개
+<br/>
 
 | 이름 | 역할 | Github |
 | ---- | ---- | ---- |
@@ -37,13 +38,9 @@
 |  김민준    |   Backend   | [minjun3021](https://github.com/minjun3021) |
 > 하차자 제외 
 
+> [프로젝트 시작 일기](https://devkly.com/essay/f-lab-clone-start/)를 보면 알 수 있듯, 모두 **현역 군인** 신분으로 프로젝트를 진행했나갔습니다.
 
-[프로젝트 시작 일기](https://devkly.com/essay/f-lab-clone-start/)를 보면 알 수 있듯, 모두 **현역 군인**으로써 프로젝트를 진행했나갔습니다.
-
-
-
-
-# 3. Issue List
+# 2. 이슈 목록
 
 성능테스트 보고서 
 
@@ -58,12 +55,10 @@
   - 천만건 데이터 `SELECT COUNT(*)`를 [`NoOffset` 구현](https://github.com/f-lab-clone/ticketing-backend/issues/113)으로 개선
   - 하나의 자원(=Event)에 대한 Lock 경쟁 발생에 대한 고민 및 [대기열 시스템](https://github.com/f-lab-clone/ticketing-backend/issues/72) 도입 후 테스트
 
-- [인터파크 트래픽 0.01% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/136)
+- [인터파크 트래픽 0.01% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/136) (WIP)
   - Connection 쓰레드 생성에 따른 부하를 쓰레드 최소개수 단순 증가로 개선
   - DB Connection Pending을 Pool 개수 증가로 개선
   - [이벤트 페이지 조회 캐싱](https://github.com/f-lab-clone/ticketing-backend/issues/137)으로 개선
-
-
 
 인프라
 - 비용 절감을 위해 [AWS ALB 삭제 후 Nginx Ingress(Baremetal) 구축](https://github.com/f-lab-clone/ticketing-infra/issues/42)
@@ -86,9 +81,7 @@
 - [jacoco + codecov를 이용한 테스트 커버리지 80% 이상 유지](https://github.com/f-lab-clone/ticketing-backend/issues/5)
 - [testcontainer를 통해 MySQL Container 도입 통합테스트 환경 구축](https://github.com/f-lab-clone/ticketing-backend/issues/31)
 
-
-
-# 4. Architecture
+# 3. Architecture
 
 ## Infra
  
@@ -117,12 +110,14 @@
 - 성능 테스트 동시 실행
 
 
+
+
+
 ![result](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/5cc5b165-fdde-4b67-968f-b94dfc037cfd)
 
 ## 대기열 시스템
 
-![image](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/cb32ad94-c810-446c-81a4-819a32f7c387)
-[TODO: 사진 업데이트]
+<img width="1474" alt="image" src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/37d47dc4-c795-437e-afb8-c13957f2c3b6">
 
 [대기열 시스템 설계 이슈](https://github.com/f-lab-clone/ticketing-backend/issues/72#issuecomment-1763249911)
-- 갱신 누락, Non-blocking, 대기열 데이터 구조 등
+- 갱신 누락 고려, Non-blocking API, 대기열 데이터 구조 등
