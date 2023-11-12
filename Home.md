@@ -2,8 +2,7 @@
 
 # 1. Instruction
 
-프로젝트 진행 기간 : 2023.07.01 ~ 2023.11.12 (약 5개월)
-- [회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) 참고
+프로젝트 진행 기간 : 2023.07.01 ~ 2023.11.12 ([회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D))
 
 [TODO: K6 => Grafana GIF 영상 첨부 위치]
 
