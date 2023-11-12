@@ -82,13 +82,13 @@
 ## Performance Test 
 
 
-성능 테스트 환경 구축에 대한 고민은 [링크](https://github.com/f-lab-clone/ticketing-infra/issues/32)를 참고해주세요.
+[성능 테스트 환경 구축에 대한 고민](https://github.com/f-lab-clone/ticketing-infra/issues/32)
 - 테스트 도구
 - 성능테스트 자동화
 - 성능테스트 부하발생 환경
 - 테스트 결과 출력 및 분석 
 
-아래와 같은 시나리오에 대한 이유는 [링크](https://github.com/f-lab-clone/ticketing-infra/wiki/Desired-State%EB%A5%BC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B4%EB%8A%94-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%99%98%EA%B2%BD#%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%99%98%EA%B2%BD%EC%9D%84-%EA%B5%AC%EC%84%B1%ED%96%88%EB%8A%94%EA%B0%80)를 참고해주세요.
+[성능테스트 시나리오 상세 설명](https://github.com/f-lab-clone/ticketing-infra/wiki/Desired-State%EB%A5%BC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B4%EB%8A%94-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%99%98%EA%B2%BD#%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%84%B1%EB%8A%A5-%ED%85%8C%EC%8A%A4%ED%8A%B8-%ED%99%98%EA%B2%BD%EC%9D%84-%EA%B5%AC%EC%84%B1%ED%96%88%EB%8A%94%EA%B0%80)
 - 애플리케이션 데이터 초기화
 - 성능 테스트 동시 실행
 
