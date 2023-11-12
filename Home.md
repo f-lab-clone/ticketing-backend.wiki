@@ -6,7 +6,7 @@
 
 ![image](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/8767516d-76fd-408c-a4e5-8140865d75d3)
 
-[TODO: 우리만의 이미지로 변경 ]
+> [TODO: 우리만의 이미지로 변경]
 
 
 성능 테스트를 목적으로 티켓팅 서비스를 구현했습니다. 
