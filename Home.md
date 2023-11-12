@@ -4,7 +4,8 @@
 
 프로젝트 진행 기간 : 2023.07.01 ~ 2023.11.12 ([회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D))
 
-![image](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/8767516d-76fd-408c-a4e5-8140865d75d3)
+![k6_with_grafana_demo](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/ce9a6833-b588-4f42-9b67-10f2b480f3a0)
+
 
 > [TODO: 우리만의 이미지로 변경]
 
