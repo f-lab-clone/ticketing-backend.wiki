@@ -99,6 +99,9 @@
 
 ## Performance Test 
 
+![result](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/5cc5b165-fdde-4b67-968f-b94dfc037cfd)
+
+
 [성능 테스트 환경 구축에 대한 고민](https://github.com/f-lab-clone/ticketing-infra/issues/32)
 - 테스트 도구
 - 성능테스트 자동화
@@ -110,10 +113,6 @@
 - 성능 테스트 동시 실행
 
 
-
-
-
-![result](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/5cc5b165-fdde-4b67-968f-b94dfc037cfd)
 
 ## 대기열 시스템
 
