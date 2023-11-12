@@ -6,9 +6,6 @@
 
 <img src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/b728aab9-d2ce-41bd-a448-c5c181b61453"  width="70%" height="70%"/>
 
-<img src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/5cc5b165-fdde-4b67-968f-b94dfc037cfd"  width="70%" height="70%"/>
-
-
 <br/> 
 
 성능 테스트를 위한 티켓팅 서비스 구현
