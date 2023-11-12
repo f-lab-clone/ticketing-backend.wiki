@@ -45,7 +45,7 @@
 - [How to scrape metrics from multiple pods using spring-actuator](https://medium.com/@hayounglim/prometheus-helm-how-to-scrape-metrics-from-multiple-pods-using-spring-actuator-08fccd0cf69e)
 - [Terraform으로 EKS Pod에 Secret 주입](https://devkly.com/devops/terraform-secret-manager/)
 - Time 컨벤션, 레이어간 데이터(에러, 응답 등) 전달 형식 등의 웹 전반적 고민을 담은 [API 고도화](https://github.com/f-lab-clone/ticketing-backend/issues/52)
-
+- [[발표자료] Desired State를 중심으로 알아보는 인프라 환경](https://github.com/f-lab-clone/ticketing-backend/wiki/Desired-State%EB%A5%BC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B4%EB%8A%94-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%99%98%EA%B2%BD)
 
 ## 성능 테스트 환경 구축
 - [Terraform을 통해 전체 배포 환경 구현](https://github.com/f-lab-clone/ticketing-infra/issues/1)
