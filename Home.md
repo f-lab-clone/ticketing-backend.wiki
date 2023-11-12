@@ -9,7 +9,7 @@
 성능 테스트를 목적으로 티켓팅 서비스를 구현했습니다. 기본적인 웹 아키텍처에 담을 수 있는 고민부터 대기열 설계까지 프로젝트에 적용해보았습니다.
 
 # 2. 팀원 소개
-
+- [회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) 참고
 
 | 이름 | 역할 | Github |
 | ---- | ---- | ---- |
@@ -17,7 +17,9 @@
 | 임하영     |  Infra     | [hihahayoung](https://github.com/hihahayoung) |
 |  박정섭    |  Backend     | [ParkJeongseop](https://github.com/ParkJeongseop) |
 |  김민준    |   Backend   | [minjun3021](https://github.com/minjun3021) |
-> 하차자 제외 ([회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D) 참고)
+> 하차자 제외 
+
+
 [프로젝트 시작 일기](https://devkly.com/essay/f-lab-clone-start/)를 보면 알 수 있듯, 모두 **현역 군인**으로써 프로젝트를 진행했나갔습니다.
 
 
