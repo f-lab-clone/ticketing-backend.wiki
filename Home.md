@@ -10,7 +10,7 @@
 
 목표: 성능 테스트를 위한 티켓팅 서비스 구현
 - 웹 Best Practice 고민 및 적용
-- 인프라: Terraform 및 EKS
+- 인프라: Terraform, EKS, ArgoCD
 - 백엔드: Spring Boot
 - 대기열 시스템: Nodejs 및 Redis
 - K6를 활용한 Spike Test 수행
