@@ -75,8 +75,7 @@
 
 [인터파크 트래픽 0.001% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/135)
 - 천만건 데이터 `SELECT COUNT(*)`를 `NoOffset`을 사용한 구조로 개선
-- 하나의 자원(=Event)에 대한 Lock 경쟁 발생에 대한 고민 및 대기열 시스템 도입 후 테스트
-
+- 하나의 자원(=Event)에 대한 Lock 경쟁 발생에 대한 고민 및 [대기열 시스템](https://github.com/f-lab-clone/ticketing-backend/issues/72) 도입 후 테스트
 
 [인터파크 트래픽 0.01% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/136)
 - [TODO: 진행중 업데이트 필요]
@@ -96,5 +95,8 @@
   - [build and test](https://github.com/f-lab-clone/ticketing-backend/issues/9)
 - [testcontainer를 통해 MySQL Container 도입 통합테스트 환경 구축](https://github.com/f-lab-clone/ticketing-backend/issues/31)
 
-
-
+### 인프라
+- 비용 절감을 위해 [AWS ALB 삭제 후 Nginx Ingress(Baremetal) 구축](https://github.com/f-lab-clone/ticketing-infra/issues/42)
+- [How to scrape metrics from multiple pods using spring-actuator](https://medium.com/@hayounglim/prometheus-helm-how-to-scrape-metrics-from-multiple-pods-using-spring-actuator-08fccd0cf69e)
+- [Terraform으로 EKS Pod에 Secret 주입](https://devkly.com/devops/terraform-secret-manager/)
+- Time 컨벤션, 레이어간 데이터(에러, 응답 등) 전달 형식 등의 웹 전반적 고민을 담은 [API 고도화](https://github.com/f-lab-clone/ticketing-backend/issues/52)
