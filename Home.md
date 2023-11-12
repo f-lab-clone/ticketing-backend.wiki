@@ -56,11 +56,13 @@
 - [Prometheus, Grafana를 이용한 모니터링 환경 구축](https://github.com/f-lab-clone/ticketing-infra/issues/30)
 
 ## CI
+- [Convention Docs](https://github.com/f-lab-clone/ticketing-backend/wiki/Convention)(Branch, CommitMsg, Naming, HTTP Response, Serialization, Test 등)
 - git prehook 및 git actions를 이용한 CI
   - [jacoco 및 codecov를 이용한 테스트 커버리지 80% 이상 유지](https://github.com/f-lab-clone/ticketing-backend/issues/5)
   - [코드 컨벤션 체크 (ktlint)](https://github.com/f-lab-clone/ticketing-backend/issues/6)
   - [commit msg convention](https://github.com/f-lab-clone/ticketing-backend/issues/14)
   - [build and test](https://github.com/f-lab-clone/ticketing-backend/issues/9)
+- [프로젝트 패키지 구조 고민](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
 - [testcontainer를 통해 MySQL Container 도입 통합테스트 환경 구축](https://github.com/f-lab-clone/ticketing-backend/issues/31)
 
 # 4. Architecture
@@ -80,7 +82,6 @@
 ![image](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/d8428a35-5262-4249-be35-1205a3686ea2)
 
 ## Performance Test 
-
 
 [성능 테스트 환경 구축에 대한 고민](https://github.com/f-lab-clone/ticketing-infra/issues/32)
 - 테스트 도구
