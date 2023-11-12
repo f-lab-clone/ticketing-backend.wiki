@@ -26,10 +26,6 @@
 
 > ALB 비용 이슈로 인해 [ALB 삭제 후 Nginx Ingress(Baremetal) 구축](https://github.com/f-lab-clone/ticketing-infra/issues/42#issue-1878969608)
 
-## CD Pipeline
-
-![image](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/d8428a35-5262-4249-be35-1205a3686ea2)
-
 ## Performance Test 
 
 ![result](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/5cc5b165-fdde-4b67-968f-b94dfc037cfd)
@@ -47,6 +43,11 @@
 
 [대기열 시스템 설계 이슈](https://github.com/f-lab-clone/ticketing-backend/issues/72#issuecomment-1763249911)
 - 갱신 누락 고려, Non-blocking API, 대기열 데이터 구조 등
+
+
+## CD Pipeline
+
+![image](https://github.com/f-lab-clone/ticketing-backend/assets/41976906/d8428a35-5262-4249-be35-1205a3686ea2)
 
 
 # 3. 성능 테스트 보고서
