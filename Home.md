@@ -22,6 +22,7 @@
 
 [Terraform을 통해 전체 배포 환경 구현](https://github.com/f-lab-clone/ticketing-infra/issues/1)
 
+
 > NAT Gateway 비용 이슈로 [Public Subnet Node Group](https://github.com/f-lab-clone/ticketing-infra/issues/61#issuecomment-1748931936) 구성 사용
 
 > ALB 비용 이슈로 인해 [ALB 삭제 후 Nginx Ingress(Baremetal) 구축](https://github.com/f-lab-clone/ticketing-infra/issues/42#issue-1878969608)
@@ -68,12 +69,16 @@
 - DB Connection Pending을 Pool 개수 증가로 개선
 - [이벤트 페이지 조회 캐싱](https://github.com/f-lab-clone/ticketing-backend/issues/137)으로 개선
 
+
 # 4. 이슈 목록 
+
 인프라
 - 비용 절감을 위해 [AWS ALB 삭제 후 Nginx Ingress(Baremetal) 구축](https://github.com/f-lab-clone/ticketing-infra/issues/42)
 - [How to scrape metrics from multiple pods using spring-actuator](https://medium.com/@hayounglim/prometheus-helm-how-to-scrape-metrics-from-multiple-pods-using-spring-actuator-08fccd0cf69e)
 - [Terraform으로 EKS Pod에 Secret 주입](https://devkly.com/devops/terraform-secret-manager/)
 - [[발표자료] Desired State를 중심으로 알아보는 인프라 환경](https://github.com/f-lab-clone/ticketing-backend/wiki/Desired-State%EB%A5%BC-%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B4%EB%8A%94-%EC%9D%B8%ED%94%84%EB%9D%BC-%ED%99%98%EA%B2%BD)
+
+
 
 성능 테스트 환경 구축
 - [Terraform을 통해 전체 배포 환경 구현](https://github.com/f-lab-clone/ticketing-infra/issues/1)
