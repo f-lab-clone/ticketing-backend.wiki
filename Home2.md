@@ -16,25 +16,7 @@
 - Prometheus 및 Grafana를 통한 모니터링 및 개선사항 보고서 작성
 
 
-# 2. 성능 테스트 보고서
-
-[`SignIn` Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/105)
-- 100만건 데이터 단일 컬럼에 대한 인덱스 추가 후 Slow Query 개선
-- 암호화 CPU 성능 이슈: CPU 코어수 증가 및 [암호화 난이도 조절](https://github.com/f-lab-clone/ticketing-backend/issues/107)에 따른 변화 관찰
-
-[JVM Warm Up Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/108)
-- 프로세스 생성 후 동일 테스트를 반복함으로 JVM CodeHeap 및 성능 변화 관찰
-
-[인터파크 트래픽 0.001% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/135)
-- 천만건 데이터 `SELECT COUNT(*)`를 [`NoOffset` 구현](https://github.com/f-lab-clone/ticketing-backend/issues/113)으로 개선
-- 하나의 자원(=Event)에 대한 Lock 경쟁 발생에 대한 고민 및 [대기열 시스템](https://github.com/f-lab-clone/ticketing-backend/issues/72) 도입 후 테스트
-
-[인터파크 트래픽 0.01% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/136) (WIP)
-- Connection 쓰레드 생성에 따른 부하를 쓰레드 최소개수 단순 증가로 개선
-- DB Connection Pending을 Pool 개수 증가로 개선
-- [이벤트 페이지 조회 캐싱](https://github.com/f-lab-clone/ticketing-backend/issues/137)으로 개선
-
-# 3. Architecture
+# 2. Architecture
 
 ## Infra
  
@@ -87,7 +69,25 @@
 <img width="1085" alt="image" src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/00651cfb-8e03-4857-bc3b-14a400c84cbe">
 
 
-# Contributors
+# 2. 성능 테스트 보고서
+
+[`SignIn` Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/105)
+- 100만건 데이터 단일 컬럼에 대한 인덱스 추가 후 Slow Query 개선
+- 암호화 CPU 성능 이슈: CPU 코어수 증가 및 [암호화 난이도 조절](https://github.com/f-lab-clone/ticketing-backend/issues/107)에 따른 변화 관찰
+
+[JVM Warm Up Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/108)
+- 프로세스 생성 후 동일 테스트를 반복함으로 JVM CodeHeap 및 성능 변화 관찰
+
+[인터파크 트래픽 0.001% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/135)
+- 천만건 데이터 `SELECT COUNT(*)`를 [`NoOffset` 구현](https://github.com/f-lab-clone/ticketing-backend/issues/113)으로 개선
+- 하나의 자원(=Event)에 대한 Lock 경쟁 발생에 대한 고민 및 [대기열 시스템](https://github.com/f-lab-clone/ticketing-backend/issues/72) 도입 후 테스트
+
+[인터파크 트래픽 0.01% Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/136) (WIP)
+- Connection 쓰레드 생성에 따른 부하를 쓰레드 최소개수 단순 증가로 개선
+- DB Connection Pending을 Pool 개수 증가로 개선
+- [이벤트 페이지 조회 캐싱](https://github.com/f-lab-clone/ticketing-backend/issues/137)으로 개선
+
+# 4. Contributors
 
 
 진행 기간 : 2023.07.01 ~ 2023.11.12 ([회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D))
