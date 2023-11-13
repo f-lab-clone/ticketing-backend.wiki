@@ -9,7 +9,7 @@
 <br/> 
 
 성능 테스트를 위한 티켓팅 서비스 구현
-- [Backend](https://github.com/f-lab-clone/ticketing-backend) Kotlin, Spring-boot, Testcontainers, K6 
+- [Backend](https://github.com/f-lab-clone/ticketing-backend) Kotlin, Spring-boot, Testcontainers, MySQL
 - [Infra](https://github.com/f-lab-clone/ticketing-infra) AWS, EKS, Terraform, Helm, Argocd, Prometheus, Grafana 
 - [Queue System](https://github.com/f-lab-clone/queuing-system) Node.js, Redis
 - K6를 활용한 Spike Test 수행
