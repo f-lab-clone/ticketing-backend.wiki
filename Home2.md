@@ -69,7 +69,7 @@
 <img width="1085" alt="image" src="https://github.com/f-lab-clone/ticketing-backend/assets/41976906/00651cfb-8e03-4857-bc3b-14a400c84cbe">
 
 
-# 2. 성능 테스트 보고서
+# 3. 성능 테스트 보고서
 
 [`SignIn` Spike Test 보고서](https://github.com/f-lab-clone/ticketing-backend/issues/105)
 - 100만건 데이터 단일 컬럼에 대한 인덱스 추가 후 Slow Query 개선
