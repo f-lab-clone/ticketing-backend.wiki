@@ -78,7 +78,10 @@ ktlint_code_style = ktlint_official
 
 
 ## HTTP Response
+
 Issue: [레이어간 데이터 전달 형식 정의 ](https://github.com/f-lab-clone/ticketing-backend/issues/36)
+
+API Docs: https://f-lab-clone.github.io/ticketing-backend/
 
 
 ### **SUCCESS RESPONSE**
