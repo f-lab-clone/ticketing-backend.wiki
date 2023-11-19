@@ -94,7 +94,7 @@
 
 
 진행 기간 : 2023.07.01 ~ 2023.11.19 ([회의록](https://github.com/f-lab-clone/ticketing-backend/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D))
-
+> 2023.07.01 ~ 2023.09.30 (집중기간)
 
 <br/>
 
