@@ -3,7 +3,7 @@
 1. Instruction
 2. Architecture
 3. Performance Test Report
-4. [Contributors](#4.-contributors)
+4. [Contributors](#4-contributors)
 
 # 1. Instruction
 
